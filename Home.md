@@ -75,30 +75,36 @@ The system is seamlessly integrated with the Ender 3 V2's software, allowing use
 * Print in a well ventilated area to reduce the risk of toxic gasses building up, especially while using plastics like ABS or TPU.
 
 # System Design Requirements
-Using An Ender-3 Requirement
-	1.1	The system shall modify an existing Ender-3 3D printer
-1.2	The system shall use PP pellets instead of filament to create 3D printed objects.
-1.3	The system may accept ABS, PLA, PETG and TPU pellets instead of filament.
-1.4	The system shall not interfere with the safety features of the Ender-3. 
-Assembly Instructions Requirements
-	2.1	The instructions shall describe the requirements to install the pellet modification.
-	2.2	The instructions shall be a highschool graduate reading level.
-2.3	The instructions shall include pictures with a step by step format for building the device.	
-Time Study Requirements
-	3.1	The construction process shall be documented and completed 3 times.
-3.2	The system shall take less than 5 hours to construct for an individual who is not familiar with the design.
-Performance Check Requirements
-4.1	There shall be no more than a ±5% difference in dimensions between a calibration cube printed by the system and a stock Ender-3. 
-4.2	There shall be no more than a ±5% difference in weight of a calibration cube printed by the system and a stock Ender-3.
-Size Requirements
-	5.1	The system shall fit in a 3 ft by 3 ft by 3ft cube space.
-	5.2	The extruder system shall weigh less than 3 pounds
-Accessibility Requirements
-	6.1	The system shall use widely available or simple pre-designed parts.
-6.2	The materials necessary to make the modification shall cost less than $350. 
-6.3	The system shall avoid melting/grinding/cutting to make parts fit. 
-6.4	The system shall only use tools that most hobbyists have easy access to. 
-6.5	If there is a specialty item, its place of purchase shall be documented.
-6.6	The system shall use fasteners, not glue. 
-6.7	The system shall use connectors whenever possible, not solder, to minimize failure of electronic components. 
-6.8	Any part requiring special skills (welding, soldering, or machining) to construct or assemble shall be quoted from at least three vendors, and justified by the team in a meeting to ensure it fits within the total budget.
+1. Using An Ender-3
+   1. The system shall modify an existing Ender-3 3D printer.
+   2. The system shall use PP pellets instead of filament to create 3D printed objects.
+   3. The system may accept ABS, PLA, PETG and TPU pellets instead of filament.
+   4. The system shall not interfere with the safety features of the Ender-3.
+2. Assembly Instructions Requirements
+   1. The instructions shall describe the requirements to install the pellet modification.
+   2. The instructions shall be a high school graduate reading level.
+   3. The instructions shall include pictures with a step by step format for building the device.	
+3. Time Study Requirements
+   1. The construction process shall be documented and completed 3 times.
+   2. The system shall take less than 5 hours to construct for an individual who is not familiar with the design.
+4. Performance Check Requirements
+   1. There shall be no more than a ±5% difference in dimensions between a calibration cube printed by the system and a stock Ender-3. 
+   2. There shall be no more than a ±5% difference in weight of a calibration cube printed by the system and a stock Ender-3.
+5. Size Requirements
+   1. The system shall fit in a 3 ft by 3 ft by 3ft cube space.
+   2. The extruder system shall weigh less than 3 pounds
+6. Accessibility Requirements
+   1. The system shall use widely available or simple pre-designed parts.
+   2. The materials necessary to make the modification shall cost less than $350.
+   3. The system shall avoid melting/grinding/cutting to make parts fit.
+   4. The system shall only use tools that most hobbyists have easy access to.
+   5. If there is a specialty item, its place of purchase shall be documented.
+   6. The system shall use fasteners, not glue.
+   7. The system shall use connectors whenever possible, not solder, to minimize failure of electronic components.
+   8. Any part requiring special skills (welding, soldering, or machining) to construct or assemble shall be quoted from at least three vendors, and justified by the team in a meeting to ensure it fits within the total budget.
+
+## Deviations from the System Design Requirements
+* 4.1 The dimensional deviations between the stock Ender and our modification was on average ±8% 
+* 4.2 The polypropylene material we used for pellet printing is unavailable in filament form, meaning we were unable to test this requirement.
+* 6.1 The core of the system uses a custom metal 3D printed logarithmic screw, which is neither simple nor widely available.
+* 6.4 Some parts of the system such as the heater block had to be machined. 
