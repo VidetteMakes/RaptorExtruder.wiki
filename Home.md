@@ -29,7 +29,7 @@ The system is seamlessly integrated with the Ender 3 V2's software, allowing use
 Assuming you don’t have access to a machine shop, the total comes out to be around $200
 
 ### Where can I buy plastic pellets?
-Pellets can be purchased in bulk from online stores like 3DxTech, we got our polypropylene (PP) pellets from [techkits.com](https://www.techkits.com/products/resin-ppnat/) because it was a much smaller quantity.
+Pellets can be purchased in bulk from online stores like [3DxTech](https://www.3dxtech.com/). We got our polypropylene (PP) pellets from [techkits.com](https://www.techkits.com/products/resin-ppnat/) because it was a much smaller quantity.
 
 ### How much does using pellets save compared to filament?
 Pellets can be around 50% cheaper compared to filament.  Depends on the quality of the filament and the size of the pellet order.
@@ -38,7 +38,7 @@ Pellets can be around 50% cheaper compared to filament.  Depends on the quality 
 Theoretically yes, although the mounting holes may be different.  Nothing involved in the printing process is tied to the Ender-3 V1 specifically.
 
 ### How fast can this printer modification print?
-We set it to print at 6.5mm/s for testing purposes, but likely could have printed faster.  A lot of the speed limitations came down to the extra weight of the modified extruder. 
+We set it to print at 6.5mm/s for testing purposes, but likely could have printed faster.  A lot of the speed limitations came down to the extra weight of the modified extruder.
 
 ### What slicer software did you use to make the custom settings for the pellet printer?
 Prusa Slicer is our slicer of choice, but it is by no means the only option.
