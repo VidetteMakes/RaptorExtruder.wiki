@@ -23,3 +23,28 @@ The hot end contains the heat stock Ender 3 heat cartridge, chosen for its ease 
 A extrusion screw bit, inserted into the hotend barrel, is driven by a stepper motor. This motor has a built in 5:1 gearbox and is connected to the extrusion screw bit through a coupler. The extrusion screw and geared stepper motor ensures a controlled and consistent feeding of pellets into the hotend barrel, contributing to the overall accuracy and reliability of the 3D printing process.
 
 The system is seamlessly integrated with the Ender 3 V2's software, allowing users to control the pellet feeding process, temperature settings, and other parameters. Ender software integration ensures user-friendly control of the 3D printing process, making it accessible to experienced and novice users.
+
+# Frequently Asked Questions (FAQ)
+Q: What is the estimated cost of making this printer modification?
+
+A: Assuming you don’t have access to a machine shop, the total comes out to be around $200
+
+Q: Where can I buy plastic pellets?
+
+A: Pellets can be purchased in bulk from online stores like 3DxTech, we got our polypropylene (PP) pellets from [techkits.com](https://www.techkits.com/products/resin-ppnat/) because it was a much smaller quantity.
+
+Q: How much does using pellets save compared to filament?
+
+A: Pellets can be around 50% cheaper compared to filament.  Depends on the quality of the filament and the size of the pellet order.
+
+Q: Does this work with new versions of the Ender 3D printer?
+
+A: Theoretically yes, although the mounting holes may be different.  Nothing involved in the printing process is tied to the Ender-3 V1 specifically.
+
+Q: How fast can this printer modification print?
+
+A: We set it to print at 6.5mm/s for testing purposes, but likely could have printed faster.  A lot of the speed limitations came down to the extra weight of the modified extruder. 
+
+Q: What slicer software did you use to make the custom settings for the pellet printer?
+
+A:  Prusa Slicer is our slicer of choice, but it is by no means the only option.
