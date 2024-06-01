@@ -48,3 +48,14 @@ A: We set it to print at 6.5mm/s for testing purposes, but likely could have pri
 Q: What slicer software did you use to make the custom settings for the pellet printer?
 
 A:  Prusa Slicer is our slicer of choice, but it is by no means the only option.
+
+## Design Problems and Solutions
+* Partially melted plastic pellets leaking through the O-ring at the interface of the “teapot” and the barrel
+  * Solution was to improve the installation of the O-ring and install a new/better teapot. O-ring no longer acts as a thermal bridge
+* Teapot would become partially melted the longer the printer remained hot.
+  * O-ring was installed better and no longer acts as a thermal bridge
+  * An additional fan was added to provide convection cooling to the top of the barrel
+* Pressure created by screw during operation would deform the bracket
+  * Bracket was replaced with a 3D printed teapot to provide improved rigidity. 
+* Screws that adjust the barrel position in the bracket do not provide adequate pressure to hold it in place.
+  * Shallow blind holes can be drilled into the barrel to allow for better hold.
