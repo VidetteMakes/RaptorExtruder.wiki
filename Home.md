@@ -25,13 +25,10 @@ A extrusion screw bit, inserted into the hotend barrel, is driven by a stepper m
 The system is seamlessly integrated with the Ender 3 V2's software, allowing users to control the pellet feeding process, temperature settings, and other parameters. Ender software integration ensures user-friendly control of the 3D printing process, making it accessible to experienced and novice users.
 
 # Frequently Asked Questions (FAQ)
-Q: What is the estimated cost of making this printer modification?
+### What is the estimated cost of making this printer modification?
+Assuming you don’t have access to a machine shop, the total comes out to be around $200
 
-A: Assuming you don’t have access to a machine shop, the total comes out to be around $200
-
-Q: Where can I buy plastic pellets?
-
-A: Pellets can be purchased in bulk from online stores like 3DxTech, we got our polypropylene (PP) pellets from [techkits.com](https://www.techkits.com/products/resin-ppnat/) because it was a much smaller quantity.
+* Q: Where can I buy plastic pellets? A: Pellets can be purchased in bulk from online stores like 3DxTech, we got our polypropylene (PP) pellets from [techkits.com](https://www.techkits.com/products/resin-ppnat/) because it was a much smaller quantity.
 
 Q: How much does using pellets save compared to filament?
 
