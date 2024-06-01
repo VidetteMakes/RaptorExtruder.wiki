@@ -49,7 +49,7 @@ Q: What slicer software did you use to make the custom settings for the pellet p
 
 A:  Prusa Slicer is our slicer of choice, but it is by no means the only option.
 
-## Design Problems and Solutions
+# Design Problems and Solutions
 * Partially melted plastic pellets leaking through the O-ring at the interface of the “teapot” and the barrel
   * Solution was to improve the installation of the O-ring and install a new/better teapot. O-ring no longer acts as a thermal bridge
 * Teapot would become partially melted the longer the printer remained hot.
@@ -59,3 +59,15 @@ A:  Prusa Slicer is our slicer of choice, but it is by no means the only option.
   * Bracket was replaced with a 3D printed teapot to provide improved rigidity. 
 * Screws that adjust the barrel position in the bracket do not provide adequate pressure to hold it in place.
   * Shallow blind holes can be drilled into the barrel to allow for better hold.
+
+# Likely Problems while Assembling the Extruder
+* Printer is beeping loudly
+  * Thermistor is likely improperly installed or damaged.  Inspect the thermistor and reseat it.  If the printer continues to beep, ensure that none of the fans are blowing on it directly.  If none of these fixes the beeping, consider replacing the thermistor. Also consider adding Kapton Tape around the heat block for improved installation. Another option to insulate the barrel if the Kapton Tape is not sufficient is the use of fiberglass insulation, like that from exhaust wrap.
+* 3D prints are messy
+  * Ensure you are using the provided print configurations.
+* 3D prints won’t stick to the bed
+  * Ensure your bed is hot enough for your choice of plastic.
+  * Clean the bed using isopropyl alcohol to ensure there is no plastic residue. 
+  * If using Polypropylene, ensure that the bed is covered in packing tape, and that the bed heat is upwards of 80 degrees celsius.  
+* Packing tape is lifting off of the bed
+  * While still printing, tape down the lifting sections with more packing tape
