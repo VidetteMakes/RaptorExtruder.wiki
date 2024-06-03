@@ -129,3 +129,32 @@ Team meeting
  * Remote extrusion system through the flexible shaft
    * Need a longer shaft if it’s going to work
  * He gave a suggestion about machining the barrel to avoid the plastic melting when the fans turn off. 
+
+# 2023-01-15
+ * Feedback from Adam
+   * Overall he’s happy with our progress and approves a prototype to be built.
+   * He has found nearby machine shops with the required tools, need to provide Adam with the correct CAD once we finalize the screw design. 
+ * Updated Adam with current design plans
+   * Corrugated tubing
+   * Pellet intake teapot
+   * New screw and barrel designs
+    * Mounting solutions
+      * Custom heated insert
+   * Potential spinning barrel solution, no screw needed
+ * We have an OPR on Jan 25, and Milestone 1 on Feb 1
+
+# 2024-02-02
+ * Update on the screw
+   * We bought two screws, long lead time so want an extra
+   * Might have to sand down to get to a better finish
+   * Adam couldn’t find someone to machine, so 3d printing is the best option
+ * General updates on the progress of our printer
+   * Barrel is in progress, having trouble machining it.  Working on a new design 
+   * New hopper plans, use the extrusion bar
+     * More new tubes
+   * Mainly waiting on barrel because everything is built around it 
+     * Once barrel is done, can print out of plastic to start working before the metal one is machined. 
+   * Update on ceramic resin, not viable for many reasons
+ * Update on the time study
+   * Adam approves of the time study format, says it’s nicer than what industry does.
+ * Overall Adam is happy with our progress. 
