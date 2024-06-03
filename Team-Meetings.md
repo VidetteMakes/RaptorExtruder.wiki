@@ -1,3 +1,37 @@
+# 2023-09-11
+Meeting with Adam
+ 1. Update
+ 2. Is there a large desire to go directly from pellets to a printed part?
+ 3. General advantages of extruding with pellets:
+    1. Lower cost of operation
+    2. Mixing and matching pellets for new blends
+    3. Instead of a polyjet, what about a polyblend? 
+ 4. Advantages of directly extruding pellets
+    1. Improved material properties
+ 5. Making our own filament:
+    1. Can interface with any printer
+    2. Lighter print head (bowden is lighter than direct drive because the extruder motor is on the frame)
+    3. Controlling the diameter can be difficult
+ 6. Last team to use pellets to filament made a module 6 feet long, system was really big
+    a. PID loop
+    b. Temp, thickness,
+    c. Existing pid controller, have tuning option
+    d. Prof. Sestito was brainstorming with Adam! Take machine that did spooling and do a PID controller, rejected because CS heavy
+
+Adam is interested in simulating being a manager.
+
+Assume user is competent enough to build the Ender 3 from the instructions.
+
+# 2023-09-18
+ * Unknown bracket geometry of Ender series is holding up the purchase of the printer
+ * Logarithmic spiral geometry, google conversations
+ * Research tree
+ * Daniel talked with his dad, learned they use name brand pellets
+ * Mikey playing golf, get samples?
+ * Call creality to figure out
+ * Purchase by october 1
+ * Sent email to creality asking about brackets
+
 # 2023-09-25
 Pellet Printer Team and Customer Meeting.  Attendance: Mikey, Blake, Ethan, Timothy, Kay, Daniel, Adam.
 * Adam showed us the previous senior design group’s filament making machine
@@ -16,3 +50,55 @@ Pellet Printer Team and Customer Meeting.  Attendance: Mikey, Blake, Ethan, Timo
   * [This is one that we would use. ](https://www.robotdigg.com/product/1604/3D-Printing-pellet-extruder-screw-and-barrel)
 * We are allowed to machine things, but ideally we would use easier materials to get.
 [[/images/SpoolingMachine.jpg|Image of spooling machine from previous senior design team]]
+
+# 2023-10-16
+Team meeting
+## Updates
+* Blake:
+* Mikey: Free pellets? Reaches out, put in contact with Mark, gave insight, company, interest form, free pellets, order some pellets ourselves
+* Tim:
+* Ethan: Printer Level, Benchy attempt, sent connect invitations to Dr. Kerrigan and expert
+* Kay: Custom J-head possibility
+* Daniel:
+## Goal
+* End of October
+* Have a plan to get a prototype by the end of November.
+* What will the prototype tell us?  If screw geometry works
+* What will calculations tell us?  Cost, power to melt, torque
+* Dr. Kerrigan design recommendations from patent
+
+## OPR Prep and things that need to happen
+* Blake
+* Daniel
+* 10 quizzes
+* Next Tuesday: Hazard analysis (Tim and Ethan are writing, Blake and Kay are reviewing)
+
+## Options:
+ 1. Pick method
+ 2. Figure out sizing
+
+* Amazon barrel and screw, just use small pellets
+* Custom J-head with custom screw
+* Custom J-head with COTS screw
+* Custom J-head with drill bit
+* COTS from Harfington, parker hannefin, misumi, ect.
+* All custom machined parts (like mahor v4)
+
+## Action Items:
+* Buy white PLA 4-5 mm
+* Buy white PETG 4-5 mm
+* RoboDigg Bit and Barrel
+* Coffee Grinder
+* Buy white PLA 1-2 mm (CANNOT FIND)
+* Buy PLA Filament
+* Ethan puts together buy form for Tina
+* Modify robodigg screw to have 6mm diameter (look at Kerrigan patent for best diameter)
+* Buy screw
+* Daniel Test Plans from SDRD
+* Record steps we have taken so far (Mikey)
+* Contact Kerrigan’s Shoe company (Tim)
+* Kay Follow up with Nick to modify head
+* Follow up with Campbell for auger bit
+* Follow up with Adam for auger bit
+* Aluminum bit for custom machining (for now)
+* Ethan worst case scenario analysis for melting plastic, also find torque maybe
