@@ -1,8 +1,5 @@
-# September 25th, 2023
-Pellet Printer Team and Customer Meeting
-
+# 2023-09-25 Pellet Printer Team and Customer Meeting
 Attendance: Mikey, Blake, Ethan, Timothy, Kay, Daniel, Adam
-
 * Adam showed us the previous senior design group’s filament making machine
   * We had considered turning pellets into filament as a solution to our project so he said he’d bring it.
 * Gave Adam a recap of our project progress
