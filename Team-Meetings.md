@@ -15,3 +15,4 @@ Attendance: Mikey, Blake, Ethan, Timothy, Kay, Daniel, Adam
   * [This is the one that they used. ](https://www.robotdigg.com/product/1719/Precious-Plastic-design-single-screw-and-barrel-for-extrusion-machine)
   * [This is one that we would use. ](https://www.robotdigg.com/product/1604/3D-Printing-pellet-extruder-screw-and-barrel)
 * We are allowed to machine things, but ideally we would use easier materials to get.
+![Image of spooling machine from previous senior design team](/images/SpoolingMachine.jpg)
