@@ -116,3 +116,16 @@ Team meeting
 * J-Head guy is ghosting Kay.
 * It would be perfectly acceptable for us to design our own screw and or barrel, according to Adam.
 * We should send him a screw we want machined and he’ll see if any of his connections can machine it.
+
+# 2023-12-04
+ * Update Adam on the custom screw
+   * Some pellets get stuck, some don’t.  Ideally we would have the screw be 2mm bigger. 
+   * He understands and approves the custom screw design as being a good solution
+ * Custom barrel brainstorming
+   * Adam wants to make sure that our heat block is where we want it before we machine it to avoid extra time machining and cost. Make it adjustable maybe.
+ * Gave an update on the hopper system
+   * Very rough right now, probably would work but it’s hefty and bulky
+   * Going to go through design iterations 
+ * Remote extrusion system through the flexible shaft
+   * Need a longer shaft if it’s going to work
+ * He gave a suggestion about machining the barrel to avoid the plastic melting when the fans turn off. 
