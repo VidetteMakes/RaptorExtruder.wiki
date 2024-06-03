@@ -102,3 +102,17 @@ Team meeting
 * Follow up with Adam for auger bit
 * Aluminum bit for custom machining (for now)
 * Ethan worst case scenario analysis for melting plastic, also find torque maybe
+
+# 2023-11-06
+* Updated Adam on our purchases
+  * Grinder - sort of works, it’s a process
+  * Pellets - PLA is too hard to grind well, PP might be better
+  * Robo Digg screw - small, our processed pellets do fit though.
+  * Pellet processing
+    * Espresso maker is a whole process to get the pellets to a small enough size.
+    * It does get small enough after grinding, then blending.
+    * Need to test it more
+  * Heating element - Stock creality heat block that we can modify
+* J-Head guy is ghosting Kay.
+* It would be perfectly acceptable for us to design our own screw and or barrel, according to Adam.
+* We should send him a screw we want machined and he’ll see if any of his connections can machine it.
