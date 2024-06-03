@@ -158,3 +158,12 @@ Team meeting
  * Update on the time study
    * Adam approves of the time study format, says it’s nicer than what industry does.
  * Overall Adam is happy with our progress. 
+
+# 2024-02-16
+ * Updated Adam on the screw sizing
+   * Slightly too big because designed around math, not real world sizings.
+ * Using thermal epoxy to adhere the heat block to the barrel
+ * Heat block will be machined, will see if we can drill it out by hand.
+ * Update on the many tubes we’ve bought.
+
+Adam told us about the verification process of his job and what needs to happen to get a product to pass audits.  Off topic but interesting. 
