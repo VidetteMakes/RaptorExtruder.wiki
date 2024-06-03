@@ -177,3 +177,36 @@ Adam told us about the verification process of his job and what needs to happen 
  * Also need to get the hopper working. 
 
 Overall, he is pleased with our progress, and excited that we have a working extrusion system. 
+
+# 2024-04-05
+Held virtually
+* Gave Adam an overview of our progress
+  * Almost done, just have to put it all together
+  * Need a better fan to cool the upper areas down
+* Just basically a progress report, he’s happy, we’re happy, everyone is happy.
+  * His kids are cute.
+* Informed Adam of the future design presentations, he might be able to make them.
+* Planned out the next meeting kind of.
+
+# 2024-05-08 Last Meeting - Ideas
+* Use PLA or PETG, not PP. For PP, you need packing tape and it peels up. See the Benchy.
+
+* Hard to find PETG and PLA pellets in small quantities – please supply the next team with them.
+
+* Printer loses heat very quickly, remake the heat block into something smaller, shorter barrel
+* Extruder stepper needs a gearbox
+* Threaded heat cartridge and thermistor, please! Makes assembly much easier.
+* Screws could stand to be smaller. 10-32 screws might be a little overkill.
+* Purging is hard. We don’t have a great system for that right now. Improve purging.
+  * Idea: [GreenBoy Pellet 3D printer](https://www.youtube.com/watch?v=f0rVNFXp9IA)
+  * [Contact GreenBoy](https://greenboy3d.de/)
+
+* We didn’t use the hopper much, we didn’t need many pellets for testing. It does work well, though!
+* The printer experiences Z-wobble, we think. The prints are a little wavy. See the benchy.
+* NOTE: We flipped the wires on the extruder motor to make it spin backwards. The helix on the printed screws go the wrong way. The CAD is fixed now, so future builds won’t need this. This is a quirk of the machine the Vinyl Velociraptors worked and and it’s important you know about it.
+* Adding an autoleveling feature would make development easier. Cuts out the busywork of manually leveling the bed. [CRTouch](https://www.amazon.com/Creality-Official-Leveling-3D-Mainboard/dp/B09CYKMYQS/ref=asc_df_B09CYKMYQS/?tag=hyprod-20&linkCode=df0&hvadid=693071814643&hvpos=&hvnetw=g&hvrand=553360260756794684&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9016213&hvtargid=pla-1661970259864&psc=1&mcid=60e5a6293be13b078fa928ebc60d2335&gad_source=1&gclid=Cj0KCQjwxeyxBhC7ARIsAC7dS38bEX7ga5NCSA05wov1BKMOcGUDwC1WJsByxdDx-lTBqHUan3R3wYgaAopnEALw_wcB) auto leveling sensor. There might be better level sensors out there (As of 5/8/24, the CRTouch is our best recommendation).
+* You may need to sand down the printed screws if you print them again. They come out with tolerances comparable to casting. Our screws were too big (We designed the screw before selecting the barrel, so we turned down their outer diameter) and the sides are very smooth. This may enhance performance on the screw that may not be seen in other screws that are made the right size the first time.
+* A cost-effective way to get the heat block threaded onto the barrel would improve the usability of the printer.
+* Adam has a google drive folder of the pellet printer project. He is going to make a GitHub repo and put it up on Reddit.
+
+* Name of the extruder is the Raptor Extruder Module.
