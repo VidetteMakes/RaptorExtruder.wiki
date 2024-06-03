@@ -167,3 +167,13 @@ Team meeting
  * Update on the many tubes we’ve bought.
 
 Adam told us about the verification process of his job and what needs to happen to get a product to pass audits.  Off topic but interesting. 
+
+# 2024-03-01
+ * Showed Adam our new extrusion system
+   * Excited to see our progress and the fact that our screw actually extrudes
+ * Adam is confident that we are in a position that if he has his child soon, we don’t need his supervision or meetings.  Basically, he believes we can finish this project on our own.
+   * Might have to do that if he gets super busy with his family 
+ * We need to improve the mounting system, make an extension for the limit switch. 
+ * Also need to get the hopper working. 
+
+Overall, he is pleased with our progress, and excited that we have a working extrusion system. 
