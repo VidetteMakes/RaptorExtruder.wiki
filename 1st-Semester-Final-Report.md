@@ -136,7 +136,8 @@ Table 4. Alternative Solutions Analysis Criteria and Weighting
 ## Appendices
 
 ### Appendix I: MATLAB Code for Maximum Extruder Mass Analysis
-`torque = 0.4; % N-meters'
+```
+torque = 0.4; % N-meters
 radius = 0.015; % meter, converted from 1.5 cm
 gantry_length = 0.345; % meter
 % print_speed = [0.03, 0.04, 0.05, 0.06, 0.07, 0.08]; % meter/sec
@@ -159,3 +160,4 @@ ylabel('maximum mass')
 title('Maximum weight for Ender-3 extruder assembly')
 figfix()
 yline(0.24,'-',{'Current Printhead Mass'});
+```
