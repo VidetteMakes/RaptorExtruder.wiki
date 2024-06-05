@@ -115,3 +115,39 @@ Table 3 Detailed Budget Breakdown (cont.)
 [Table 4]
 
 Table 4. Alternative Solutions Analysis Criteria and Weighting
+
+## References
+[1] “Irwin® 1/4" x 8" Auger Drill bit,” IRWIN® 1/4" x 8" Auger Drill Bit at Menards®, https://www.menards.com/main/tools/power-tool-accessories/drill-bits-accessories/irwin-reg-8-auger-drill-bit/49904/p-1444436169726-c-10079.htm (accessed Oct. 9, 2023)
+[2] 3D printer T8 lead screw rigid shaft coupler clamp stepper ... - amazon.com, https://www.amazon.com/Printer-Coupler-Stepper-Coupling-5x8x25mm/dp/B089G5LY9N (accessed Oct. 9, 2023).
+[3] Amazon.com: Polisi3d DIY parts pellet feeding screw rod and heat break ..., https://www.amazon.com/Pellet-Feeding-extruder-Printer-Accessories/dp/B081NG8PN   (accessed Oct. 9, 2023).
+[4] “DIY parts pellet feeding screw rod and heat break Tube Holder,” polisi3d.com, https://polisi3d.com/shop/uncategorized/polisi3d-diy-parts-pellet-feeding-screw-rod-and-heat-break-tube-holder-for-pellet-extruder-large-format-3d-printer-accessories-and-particle-blast-cleaning-machine-use/ (accessed Oct. 9, 2023).
+[5] S. Whyman, K. M. Arif, and J. Potgieter, “Design and development of an extrusion system for 3D printing biopolymer pellets,” The International Journal of Advanced Manufacturing Technology, vol. 96, no. 9–12, pp. 3417–3428, 2018. doi:10.1007/s00170-018-1843-y
+[6] Long-life bolts-what are the options?, which is the best one?, https://verticalsection.caves.org/nh/47/bolting.pdf (accessed Oct. 9, 2023). 
+[7] My fully upgraded ANET A8 caught fire yesterday and almost burned my house down. Reddit. (n.d.). https://www.reddit.com/r/3Dprinting/comments/a8g0dz/my_fully_upgraded_anet_a8_caught_fire_yesterday/#:~:text=90%25%20of%20the%20%E2%80%9Cprinter%20caught,t%20use%20an%20Anet%20A8 
+[8] Polygenis, T. (n.d.). What is 3D printer thermal runaway and how to prevent it. Wevolver. https://www.wevolver.com/article/what-is-3d-printer-thermal-runaway-and-how-to-prevent-it
+
+## Appendices
+Appendix I: MATLAB Code for Maximum Extruder Mass Analysis
+torque = 0.4; % N-meters
+radius = 0.015; % meter, converted from 1.5 cm
+gantry_length = 0.345; % meter
+% print_speed = [0.03, 0.04, 0.05, 0.06, 0.07, 0.08]; % meter/sec
+print_speed = linspace(0.01, 0.1, 10)
+force = radius / torque; % newtons
+
+work = force * gantry_length; % joules
+
+travel_time = print_speed ./ gantry_length; % meters per second
+
+power = work * gantry_length; %watts
+
+mass = power./(print_speed * gantry_length); %kg
+
+pounds = mass * 2.205; % convert to pounds
+
+plot(print_speed, pounds, 'bo', 'MarkerSize',15)
+xlabel('print speed')
+ylabel('maximum mass')
+title('Maximum weight for Ender-3 extruder assembly')
+figfix()
+yline(0.24,'-',{'Current Printhead Mass'});
