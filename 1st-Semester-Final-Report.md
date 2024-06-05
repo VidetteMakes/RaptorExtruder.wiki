@@ -85,3 +85,33 @@ When looking at the budget for the project, we decided to split the modification
 
 ## Section XI: Conclusion
 The Vinyl Velociraptors will be using a modified Ender 3, printed parts, common off the shelf parts, and publicly available custom parts to create the subsystems for the Ender-3. The pellet intake, extrusion, and hotend systems come together to create a pellet extrusion 3d printer at a hobbyist price point. The team will be using proven design theories and systems to ensure the assembled system will work to our set standards. The current prototypes validate both designs in different ways.  Each with advantages and disadvantages which will need further testing. These future tests will impact the direction the printer modification will take. Once a finalized prototype is assembled, the finer details can be addressed. To complete the customer requests, an assembly guide with an accompanying time study will be made. This will be constructed once the modification is entirely finalized. The 3D printer modification is on track to be completed on schedule and on budget.
+
+## Figures and Tables
+
+[Figure 1 System Overview]
+
+Figure 1. The extruder system is broken up into three main subsystems: Hotend, Extrusion, and Pellet Intake. The subsystems work together to intake pellets and extrude them in a consistent, molten plastic line at a constant temperature and flow.
+
+[Figure 2 Printhead Speed vs. Weight]
+
+Figure 2. Maximum printhead mass must decrease in order to increase maximum print speed.
+
+[Figure 3 Thermal Analysis]
+
+Figure 3. The extruder temperature drops off quickly, even only with ambient convection. Polypropylene, abbreviated as PP in the industry, is the main material this project focuses on printing due to its ubiquity in the injection molding industry.
+
+[Table 1]
+
+Table 1 Detailed Budget Breakdown
+
+[Table 2]
+
+Table 2 Detailed Budget Breakdown (cont.)
+
+[Table 3]
+
+Table 3 Detailed Budget Breakdown (cont.)
+
+[Table 4]
+
+Table 4. Alternative Solutions Analysis Criteria and Weighting
